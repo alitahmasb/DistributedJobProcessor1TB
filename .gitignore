@@ -3,3 +3,5 @@
 ################################################################################
 
 /.vs
+/DistributedJobProcessor.Worker/bin/Debug/net9.0
+/DistributedJobProcessor.Worker/.vs
